@@ -4,6 +4,8 @@
 
 Based in Brasília, Brazil · Working remotely with teams in English and Portuguese
 
+🌐 **Portfólio:** https://alynebarros.github.io/ — casos, agentes e resultados (PT/EN)
+
 ## What I do
 
 - **Applied AI in production systems** — agents, RAG, document intelligence and workflow automation integrated with ERP/SAP (OData), Microsoft 365, APIs and data platforms
